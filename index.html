@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Mix Léonard</title>
+<style>
+  :root { --bg: #fbfbfa; --fg: #141414; --muted: #5d5d5a; --accent: #1f4fd1; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121212; --fg: #ececea; --muted: #a2a29e; --accent: #8fb0ff; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; padding: 56px 16px 72px; }
+  main { max-width: 38rem; margin: 0 auto; display: grid; gap: 32px; }
+  header { border-top: 4px solid var(--fg); padding-top: 16px; }
+  .label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 2.25rem; line-height: 1.1; margin: 8px 0 0; }
+  section { border-top: 1px solid var(--fg); padding-top: 16px; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  p { margin: 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  footer { border-top: 1px solid var(--fg); padding-top: 12px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="label">Script personnel · Apple Music</span>
+    <h1>Top Mix Léonard</h1>
+  </header>
+  <section>
+    <h2>Ce que fait le script</h2>
+    <p>Un script JavaScript for Automation, lancé sur un Mac, sélectionne les titres les plus écoutés de ma bibliothèque Apple Music sur les quatre dernières années, puis les ordonne en playlist selon une courbe de tempo et des tonalités voisines sur la roue de Camelot. Usage strictement privé.</p>
+  </section>
+  <section>
+    <h2>Données de tempo et de tonalité</h2>
+    <p>Les BPM et les tonalités proviennent de <a href="https://getsongbpm.com">GetSongBPM</a>, via son API publique.</p>
+  </section>
+  <footer>BPM data provided by <a href="https://getsongbpm.com">GetSongBPM.com</a></footer>
+</main>
+</body>
+</html>
